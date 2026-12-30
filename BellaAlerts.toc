@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Bella's Alerts
+## Notes: Choose which on-screen native error alerts to hide.
+## Author: Bella
+## Version: 1.9
+## IconTexture: Interface\AddOns\BellaAlerts\Icon.tga
+## SavedVariables: BellaAlertsDB
+BellaAlerts.lua

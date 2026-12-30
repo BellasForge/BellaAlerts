@@ -1,0 +1,11 @@
+Bella's Alerts — Bella's Forge
+
+References used to research native on-screen error identifiers and behavior:
+Gethe's WoW UI source archive — https://github.com/Gethe/wow-ui-source
+Warcraft Wiki — https://warcraft.wiki.gg/wiki/UI_ERROR_MESSAGE
+Wanderer by Jaecko — https://github.com/Jaecko/wanderer/blob/main/Screen.lua
+
+The runtime implements its own native filtering and settings UI. Identifiers
+and API behavior were researched from the references above; no external
+addon/library code or assets are bundled. World of Warcraft is Blizzard's game.
+Original Bella's Forge code and artwork: GPL-3.0 (see LICENSE.txt).
